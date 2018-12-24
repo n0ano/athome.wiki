@@ -1,7 +1,24 @@
 # AtHome User Manual
-this is the user manual for the AtHome android app.
-## eGauge
-## Weather
-## Outlets
-## Developer
-## About
+The AtHome app can be used to monitor energy usage and control intelligent devices in the home.
+## Display
+The display is divided into 3 sections:
+1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house, and a solar array).  Note that this area can be disable in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
+* A red arrow from the grid to the house indicates that the house is consuming (e.g. buying) power from the grid whereas a green arrow from the house to the grid indicates that the house is generating  (e.g. selling) power to the grid.
+* A white arrow from the house the solar array shows whether the solar array is generating power or no.
+2. The middle area shows the current weather both inside (obtained from ecoBee thermostats) and outside of the house (obtained from Weather Underground personal weather stations).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disable in the **Weather configuration** section.
+1. The bottom area monitors and controls intelligent electrical outlets.  Currently X10 (with some huge caveats detailed in the __Device support__ section) and Tp-Link outlets are supported.
+### Phone vs Tablet
+The app will work properly on either a phone or a tablet but there are some configuration settings that you should use when running on a phone (the app likes having the wide display offered by a tablet).  Both the _eGauge_ and _Weather_ configuration dialogs offer a set of **Layout** radio buttons.  Selecting **Phone** will create a display with vertical elements more suitable for a phone.  Selecting **Tablet** will create more horizontal elements that display nicely on a tablet.  Note that the **Tablet** display will still work on a phone but the display will be truncated if you hold the phone in portrait mode although it should display properly if you hold the phone in landscape mode.
+# Configuration
+Given that the app is accessing slightly sensitive information there is a certain amount of configuration that is required to enable the different devices.
+### eGauge
+### Weather
+### Outlets
+### Developer
+### About
+# Device support
+* eGauge
+* Weather Underground
+* ecoBee thermostats (I'd like to support Nest but they seem to have frozen their developer program and I'm not interested in trying to reverse engineer their API).
+* Tp-Link outlets
+* X10 - sort of support.  The problem is that there is no official API to control X10 devices.  I have written some simple perl scripts that, in conjunction with the **Heyu** Linux package allow remote control of X10 devices.  The problem is that this solution requires that you have an HTTP server that has an RS-232 serial connection and an XGiven that the app is accessing slightly sensitive information there is a certain amount of configuration that is required to enable the different devices.10 CM11A controller.  (Although, I just checked and there seems to be an X10 Wifi Hub available, I'll see if I can get one and add support for it.)
