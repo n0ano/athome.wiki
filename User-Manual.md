@@ -32,11 +32,14 @@ The Weather configuration dialog presents 3 different controls - Layout, ecoBee 
 
 * **WEATHER UNDERGROUND CONFIGURATION** - pressing this button will bring up a new dialog to configure a Weather Underground personal weather station.  This new dialog is easy, it only has one text edit field (_Station ID_) that contains the Weather Underground station ID that you wish to use. 
 ### Outlets
-
+Three areas that need to be configured for outlets:
+* **Battery** - the app was designed to work as an always on tablet placed in a convenient location in the house, providing instant access and control.  The problem is the battery in an Android tablet (or phone or any mobile device) is not designed to be connected to a charger 24/7.  (Trust me, I know, I inadvertently did this to 2 phones and destroyed the.  The battery will eventually, in my case it took about a year, outgas and build up enough pressure to break the back off your device.)  To alleviate this problem the AtHome app uses a controlled outlet to turn power on and off to the device so that the device is not being charged constantly.  The **Battery outlet** selector chooses when intelligent outlet controls the power to the Android device.  When the battery charge on the Android device drops below **Battery min%** the outlet is turned on.  When the battery charge gets above **Battery max%** the outlet is turned off.
+* **X10 CONFIGURATION** - this button brings up a new dialog to configure X10 controls but,as discussed under **Device support**, the app sort of controls X10 devices but only if you have installed my own X10 remote control software.  Doable but not for the faint of heart and only available if you run your own Link based HTTP server.
+* **TP-LINK CONFIGURATION** - this button brings up a new dialog to configure Tp-Link intelligent switches.  The configuration is very simple, there is a text edit field for your Tp-Link user name and another for your Tp-Link password.  Note that initial configuration and setup of Tp-Link outlets is outside the scope of the AtHome app, use the Tp-Link **Kasa** app for that chore.
 ### Developer
 This dialog presents 2 options that are only of interest to a developer on this app:
 
-* **Debugging print** - if checked then extra debugging prints (basically all ethernet requests) are sent to the Android console.
+* **Debugging prints** - if checked then extra debugging prints (basically all ethernet requests) are sent to the Android console.
 * **Battery level %** - if 0 then the battery level is obtained from the Android device itself.  Any other number will cause the app to not check the device and just set the battery level to this number (useful when debugging the battery control for an intelligent outlet, not much use otherwise).
 ### About
 Shows the version number of the app and also acknowledges the authors of some of the icons used by the app.
