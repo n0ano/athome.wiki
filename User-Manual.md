@@ -14,13 +14,25 @@ Given that the app is accessing slightly sensitive information there is a certai
 ### eGauge
 There are only two things to configure for an eGauge controler - layout and server url.
 
-**Layout** offers 3 choices:
+* **Layout** offers 3 choices:
 1. None - The eGauge area will not be shown
 1. Tablet - The eGauge area will use larger icons that are easier to see on a tablet.
 1. Phone - The eGauge area will use smaller icons that fit on a phone in portrait mode.
 
-**Server** presents an edit field where the URL for the eGauge device is entered.  The server URL must begin with a protocol (e.g. _http://_).  The server name itself can be the local machine name (if you only want to access the device from your local Wifi network) or the cloud based name (typically using a suffix of _.d.egauge.net_).  For example, my eGauge device can be specified as either _http://n0ano-eg_ or _http://n0ano-eg.d.egauge.net_.  Note that this app does _not_ deal with eGauge security, if your device has enabled site-wide security you will not be able to talk to it.
+* **Server** presents an edit field where the URL for the eGauge device is entered.  The server URL must begin with a protocol (e.g. _http://_).  The server name itself can be the local machine name (if you only want to access the device from your local Wifi network) or the cloud based name (typically using a suffix of _.d.egauge.net_).  For example, my eGauge device can be specified as either _http://n0ano-eg_ or _http://n0ano-eg.d.egauge.net_.  Note that this app does _not_ deal with eGauge security, if your device has enabled site-wide security you will not be able to talk to it.
+### Weather ###
+The Weather configuration dialog presents 3 different controls - Layout, ecoBee and Weather Underground.
+
+* **Layout** the same 3 choices that the eGauge section provides:
+1. None - The eGauge area will not be shown
+1. Tablet - The eGauge area will utilize the space on a tablet by presenting a single row consisting of termperature (both inside and outside), barometric pressure, wind info, and rain fall.
+1. Phone - The eGauge area will fit on a portrait oriented phone by showing 3 rows - outside temperature on row 1, inside temperature on row 2, and barometric pressure, wind info and rain fall on the 3rd row.
+
+* **ECOBEE CONFIGURATION** - pressing this button will bring up a new dialog to configure the ecoBee thermostats.  Unfortunately, this process is complex enough that it warrants a separate section in this document, see that section for the details.
+
+* **WEATHER UNDERGROUND CONFIGURATION** - pressing this button will bring up a new dialog to configure a Weather Underground personal weather station.  This new dialog is easy, it only has one text edit field (_Station ID_) that contains the Weather Underground station ID that you wish to use. 
 ### Outlets
+
 ### Developer
 ### About
 # Operation
