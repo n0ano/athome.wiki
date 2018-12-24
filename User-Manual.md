@@ -12,10 +12,18 @@ The app will work properly on either a phone or a tablet but there are some conf
 # Configuration
 Given that the app is accessing slightly sensitive information there is a certain amount of configuration that is required to enable the different devices.
 ### eGauge
-### Weather
+There are only two things to configure for an eGauge controler - layout and server url.
+
+**Layout** offers 3 choices:
+1. None - The eGauge area will not be shown
+1. Tablet - The eGauge area will use larger icons that are easier to see on a tablet.
+1. Phone - The eGauge area will use smaller icons that fit on a phone in portrait mode.
+
+**Server** presents an edit field where the URL for the eGauge device is entered.  The server URL must begin with a protocol (e.g. _http://_).  The server name itself can be the local machine name (if you only want to access the device from your local Wifi network) or the cloud based name (typically using a suffix of _.d.egauge.net_).  For example, my eGauge device can be specified as either _http://n0ano-eg_ or _http://n0ano-eg.d.egauge.net_.  Note that this app does _not_ deal with eGauge security, if your device has enabled site-wide security you will not be able to talk to it.
 ### Outlets
 ### Developer
 ### About
+# Operation
 # Device support
 * eGauge
 * Weather Underground
