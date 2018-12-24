@@ -31,7 +31,8 @@ The Weather configuration dialog presents 3 different controls - Layout, ecoBee 
 1. None - The eGauge area will not be shown
 1. Tablet - The eGauge area will utilize the space on a tablet by presenting a single row consisting of termperature (both inside and outside), barometric pressure, wind info, and rain fall.
 1. Phone - The eGauge area will fit on a portrait oriented phone by showing 3 rows - outside temperature on row 1, inside temperature on row 2, and barometric pressure, wind info and rain fall on the 3rd row.
-* **ECOBEE CONFIGURATION** - pressing this button will bring up a new dialog to configure the ecoBee thermostats.  Unfortunately, this process is complex enough that it warrants a separate section in this document, see **ecoBee Configuration** section for the details.
+* **ECOBEE CONFIGURATION** - pressing this button will bring up a new dialog to configure the ecoBee thermostats.  The dialog will show the current **App Key**, **Access Token**, and **Refresh Token** values.  This dialog will also let you choose which thermostat to control via the **Which Thermostat** drop down.
+The other two buttons, **HOW TO AUTHORIZE** and **CREATE PIN**, are used to configure access to your ecoBee thermostats.  Unfortunately, this process is complex enough that it warrants a separate section in this document, see the **ecoBee Configuration** section for the details.
 * **WEATHER UNDERGROUND CONFIGURATION** - pressing this button will bring up a new dialog to configure a Weather Underground personal weather station.  This new dialog is easy, it only has one text edit field (_Station ID_) that contains the Weather Underground station ID that you wish to use. 
 ### Outlets
 Three areas that need to be configured for outlets:
@@ -46,7 +47,7 @@ This dialog presents 2 options that are only of interest to a developer on this 
 Shows the version number of the app and also acknowledges the authors of some of the icons used by the app.  (The circular progress indicator doesn't mean anything, it's just there for the fun of it.)
 #### ecoBee Configuration
 Unfortunately, ecoBee uses a token based authentication scheme that requires a rather baroque set of handshaked in order to get the app in sync with the ecoBee servers.  AtHome tries to make the process as easy on the user as possible but there are still a set of steps that require operator intervention.  Pressing the **ECOBEE CONFIGURATION** button in the **Weather** dialog starts this process.
-* A new dialog will popup up showing an **Api Key**, **Access Token**, **Refresh Token**, **HOW TO AUTHORIZE** button and **CREATE PIN** button.  The **Api Key** is crucial to this process and will be filled in by the user (don't worry, it's 32 random characters but you don't have to type it in manually) when the **Access Token** and **Refresh Token** fields are informative only.
+* A new dialog will popup up showing an **Api Key**, **Access Token**, **Refresh Token**, **HOW TO AUTHORIZE** button and **CREATE PIN** button.  The **Api Key** is crucial to this process and will be filled in by the user (don't worry, it's 32 random characters but you don't have to type it in manually) while the **Access Token** and **Refresh Token** fields are informative only.
 * Pressing the **HOW TO AUTHORIZE** button brings up a new dialog that contains instructions on how to proceed and a **Start** button.  Read the instructions for the details and then hit the **Start** button.
 * This will spawn a browser that goes to the ecoBee login portal.  Login to the web portal, create a new app, which generates a new Api Key and then copy that key to the clipboard.
 * Switch back to the AtHome app and paste that key into the **Api Key** field.
