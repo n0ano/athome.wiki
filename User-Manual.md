@@ -34,7 +34,12 @@ The Weather configuration dialog presents 3 different controls - Layout, ecoBee 
 ### Outlets
 
 ### Developer
+This dialog presents 2 options that are only of interest to a developer on this app:
+
+* **Debugging print** - if checked then extra debugging prints (basically all ethernet requests) are sent to the Android console.
+* **Battery level %** - if 0 then the battery level is obtained from the Android device itself.  Any other number will cause the app to not check the device and just set the battery level to this number (useful when debugging the battery control for an intelligent outlet, not much use otherwise).
 ### About
+Shows the version number of the app and also acknowledges the authors of some of the icons used by the app.
 # Operation
 # Device support
 * eGauge
