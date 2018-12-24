@@ -36,7 +36,7 @@ This dialog presents 2 options that are only of interest to a developer on this 
 * **Debugging prints** - if checked then extra debugging prints (basically all ethernet requests) are sent to the Android console.
 * **Battery level %** - if 0 then the battery level is obtained from the Android device itself.  Any other number will cause the app to not check the device and just set the battery level to this number (useful when debugging the battery control for an intelligent outlet, not much use otherwise).
 ### About
-Shows the version number of the app and also acknowledges the authors of some of the icons used by the app.
+Shows the version number of the app and also acknowledges the authors of some of the icons used by the app.  (The circular progress indicator doesn't mean anything, it's just there for the fun of it.)
 #### ecoBee Configuration
 Unfortunately, ecoBee uses a token based authentication scheme that requires a rather baroque set of handshaked in order to get the app in sync with the ecoBee servers.  AtHome tries to make the process as easy on the user as possible but there are still a set of steps that require operator intervention.  Pressing the **ECOBEE CONFIGURATION** button in the **Weather** dialog starts this process.
 * A new dialog will popup up showing an **Api Key**, **Access Token**, **Refresh Token**, **HOW TO AUTHORIZE** button and **CREATE PIN** button.  The **Api Key** is crucial to this process and will be filled in by the user (don't worry, it's 32 random characters but you don't have to type it in manually) when the **Access Token** and **Refresh Token** fields are informative only.
@@ -49,6 +49,22 @@ Unfortunately, ecoBee uses a token based authentication scheme that requires a r
 
 As advertised, rather baroque, but you really only have to copy/paste one 32 character key, remember one 4 character PIN and switch back and forth between the AtHome app and a browser a few times.
 # Operation
+Operation is fairly straight forward.  The app will continuously get the status of the eGauge device, the weather, and all intelligent outlets and display that status.  The app tries to minimize internet traffic by only checking eGauge status every 10 seconds, weather status ever 60 seconds (the weather doesn't change that rapidly), and the outlet status every 10 seconds.  Likewise, there's a status bar to the left of the inside and outside temperatures showing when they will be update.
+### eGauge display
+There is a status bar to the left of the grid icon in the eGauge area of the display that shows when the eGauge status will be checked.  Note that, in addition to the arrows indicating how power is flowing, there is an explicit value for the instantaneous watts going to/from the grid, to/from the house and to/from the solar array under each icon.
+### Weather display
+#### Outside
+There's a status bar showing when the next update will occur.  Pressing the _house_ icon will bring up a dialog showing the minimum and maximum temperatures and when they occurred during the last 24 hours.  The _barometric_ icon will show up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer (it also shows no arrows when the app first starts, the app uses a trailing average that needs 10 minutes of data).
+#### Inside
+Similar status bar showing when the next update will occur.  Also, pressing the _house_ icon will bring up a dialog showing the minimum and maximum temperatures and when they occurred during the last 24 hours.
+##### Thermostat hold
+Pressing the inside temperature brings up a dialog that allows you to set a hold on the thermostat.  **Temp:** is a number picker that chooses what temperature you want to set the thermostat to.  **Hold until:** controls whether you want the hold to last until the next programmed event (**Next period**) or permanently (**Forever**).  Pressing the **HOLD** button will set the thermostat hold.  Pressing the **RESUME** button will ignore everything else on this page and immediately resume the thermostat program.
+
+Note that if a hold is in effect then the inside temperature on main display will be shown in red.
+### Outlets
+There is an icon and label for every intelligent outlet the app knows about.  The icon will be normal if the outlet is on and the icon will have a slash through it if the outlet is off.  Pressing the icon will change the state of the outlet, turning if off if it was on or turning it on if it was off.
+
+Doing a long press on the icon put the outlet in a pseudo-hold state.  It's icon will change color to red (to indicate it's in a pseudo-hold state) but short pressing the icon will still turn the outlet on and off.  The difference is the outlet will be ignored for battery purposes (this feature was useful in debugging the battery control code but probably isn't very useful otherwise but it doesn't hurt anything so I decided to leave it in.)
 # Device support
 * eGauge
 * Weather Underground
