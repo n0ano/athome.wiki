@@ -4,7 +4,7 @@ The AtHome app can be used to monitor energy usage and control intelligent devic
 The display is divided into 3 sections:
 1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house, and a solar array).  Note that this area can be disable in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
 * A red arrow from the grid to the house indicates that the house is consuming (e.g. buying) power from the grid whereas a green arrow from the house to the grid indicates that the house is generating  (e.g. selling) power to the grid.
-* A white arrow from the house the solar array shows whether the solar array is generating power or no.
+* A white arrow from the house the solar array shows whether the solar array is generating power or not.
 2. The middle area shows the current weather both inside (obtained from ecoBee thermostats) and outside of the house (obtained from Weather Underground personal weather stations).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disable in the **Weather configuration** section.
 1. The bottom area monitors and controls intelligent electrical outlets.  Currently X10 (with some huge caveats detailed in the __Device support__ section) and Tp-Link outlets are supported.
 ### Phone vs Tablet
