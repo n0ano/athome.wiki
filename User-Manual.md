@@ -7,7 +7,9 @@ The display is divided into 3 sections:
 * A white arrow from the house the solar array shows whether the solar array is generating power or not.
 2. The middle area shows the current weather both inside (obtained from ecoBee thermostats) and outside of the house (obtained from Weather Underground personal weather stations).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disable in the **Weather configuration** section.
 1. The bottom area monitors and controls intelligent electrical outlets.  Currently X10 (with some huge caveats detailed in the __Device support__ section) and Tp-Link outlets are supported.
-### Phone vs Tablet
+
+More details on the display are provided in the **Operation** section below.
+#### Phone vs Tablet
 The app will work properly on either a phone or a tablet but there are some configuration settings that you should use when running on a phone (the app likes having the wide display offered by a tablet).  Both the _eGauge_ and _Weather_ configuration dialogs offer a set of **Layout** radio buttons.  Selecting **Phone** will create a display with vertical elements more suitable for a phone.  Selecting **Tablet** will create more horizontal elements that display nicely on a tablet.  Note that the **Tablet** display will still work on a phone but the display will be truncated if you hold the phone in portrait mode although it should display properly if you hold the phone in landscape mode.
 # Configuration
 Given that the app is accessing slightly sensitive information there is a certain amount of configuration that is required to enable the different devices.
@@ -60,7 +62,7 @@ Similar status bar showing when the next update will occur.  Also, pressing the 
 ##### Thermostat hold
 Pressing the inside temperature brings up a dialog that allows you to set a hold on the thermostat.  **Temp:** is a number picker that chooses what temperature you want to set the thermostat to.  **Hold until:** controls whether you want the hold to last until the next programmed event (**Next period**) or permanently (**Forever**).  Pressing the **HOLD** button will set the thermostat hold.  Pressing the **RESUME** button will ignore everything else on this page and immediately resume the thermostat program.
 
-Note that if a hold is in effect then the inside temperature on main display will be shown in red.
+Note that if a hold is in effect then the inside temperature on the main display will be shown in red.
 ### Outlets
 There is an icon and label for every intelligent outlet the app knows about.  The icon will be normal if the outlet is on and the icon will have a slash through it if the outlet is off.  Pressing the icon will change the state of the outlet, turning if off if it was on or turning it on if it was off.
 
