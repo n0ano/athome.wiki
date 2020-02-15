@@ -65,9 +65,10 @@ As advertised, rather baroque, but you really only have to copy/paste one 32 cha
 # Operation
 Operation is fairly straight forward.  The app will continuously get the status of the eGauge device, the weather, and all intelligent outlets and display that status.  The app tries to minimize internet traffic by only checking eGauge status every 10 seconds, weather status ever 60 seconds (the weather doesn't change that rapidly), and the outlet status every 10 seconds.  Likewise, there's a status bar to the left of the inside and outside temperatures showing when they will be update.
 ### eGauge display
-There is an optional status bar to the left of the grid icon in the eGauge area of the display that shows when the eGauge status will be checked.  Note that, in addition to the arrows indicating how power is flowing, there is an explicit value for the instantaneous watts going to/from the grid, to/from the house and to/from the solar array under each icon.
+Note that, in addition to the arrows indicating how power is flowing, there is an explicit value for the instantaneous watts going to/from the grid, to/from the house and to/from the solar array under each icon.
 ### Weather display
-There's a status bar showing when the next update will occur.  Pressing the _house_ icon will bring up a dialog showing the minimum and maximum temperatures and when they occurred during the last 24 hours.  The _barometric_ icon will show up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer (it also shows no arrows when the app first starts, the app uses a trailing average that needs 10 minutes of data).
+Pressing the _house_ icon will bring up a dialog showing the minimum and maximum temperatures and when they occurred during the last 24 hours.  The _barometric_ icon will show up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer (it also shows no arrows when the app first starts, the app uses a trailing average that needs 10 minutes of data).
+Although the app can monitor multiple weather stations it will only show one station at a time.  Just swiping left or right in the weather display will switch to the next/previous weather station.
 #### Thermostat
 This is a two column table showing the current temperature for every thermostat in the house.
 ##### Thermostat hold
