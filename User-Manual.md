@@ -5,6 +5,7 @@ The AtHome app is a whole house solution designed to monitor and control the int
 * Display current temperature from ecoBee thermostats
 * Set temperature hold states for ecoBee thermostats
 * Monitory and control intelligent X10 and Tp-Link electrical outlets
+* Act as a digital photo frame
 ## Display
 The display is divided into 3 sections:
 1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house, and a solar array).  Note that this area can be disabled in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
