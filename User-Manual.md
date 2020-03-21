@@ -82,7 +82,9 @@ There is an icon and label for every intelligent outlet the app knows about.  Th
 Doing a long press on the icon put the outlet in a pseudo-hold state.  It's icon will change color to red (to indicate it's in a pseudo-hold state) but short pressing the icon will still turn the outlet on and off.  The difference is the outlet will be ignored for battery purposes (this feature was useful in debugging the battery control code but probably isn't very useful otherwise but it doesn't hurt anything so I decided to leave it in.)
 # Device support
 * eGauge
-* Weather Underground
+* Weather Underground (for personal weather stations)
+* NOAA weather (for USA cities)
+* OpenWeather (for international cities)
 * ecoBee thermostats (I'd like to support Nest but they seem to have frozen their developer program and I'm not interested in trying to reverse engineer their API).
 * Tp-Link outlets
-* X10 - sort of support.  The problem is that there is no official API to control X10 devices.  I have written some simple perl scripts that, in conjunction with the **Heyu** Linux package allow remote control of X10 devices.  The problem is that this solution requires that you have an HTTP server that has an RS-232 serial connection and an X10 CM11A controller.  (Although, I just checked and there seems to be an X10 Wifi Hub available, I'll see if I can get one and add support for it.)
+* X10 - sort of support.  The problem is that there is no official API to control X10 devices.  I have written some simple perl scripts that, in conjunction with the **Heyu** Linux package allow remote control of X10 devices.  The problem is that this solution requires that you have an HTTP server that has an RS-232 serial connection and an X10 CM11A controller.  (There is an X10 Wifi Hub available but there's not publicly available documentation for an API to that hub.  If an API is ever documented then the app will be updated to support it.)
