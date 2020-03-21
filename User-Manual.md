@@ -1,7 +1,7 @@
 # AtHome User Manual
 The AtHome app is a whole house solution designed to monitor and control the intelligent features of your home.  It can:
 * Monitor the energy usage of your house as reported by an eGauge device.
-* Show weather information from a Weather Underground personal weather station.
+* Show weather/forecast information from a Weather Underground personal weather station, NOAA city, OpenWeather city.
 * Display current temperature from ecoBee thermostats
 * Set temperature hold states for ecoBee thermostats
 * Monitory and control intelligent X10 and Tp-Link electrical outlets
