@@ -2,13 +2,13 @@
 The AtHome app is a whole house solution designed to monitor and control the intelligent features of your home.  It can:
 * Monitor the energy usage of your house as reported by an eGauge device.
 * Show weather/forecast information from a Weather Underground personal weather station, NOAA city, OpenWeather city.
-* Display current temperature from ecoBee thermostats
-* Set temperature hold states for ecoBee thermostats
-* Monitory and control intelligent X10 and Tp-Link electrical outlets
+* Display current temperature from ecoBee thermostats and set temperature hold states
+* Display streaming video from IP cameras
+* Monitory and control intelligent X10, Tp-Link, and Wemo electrical outlets
 * Act as a digital photo frame
 ## Display
 The display is divided into 3 sections:
-1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house, and a solar array).  Note that this area can be disabled in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
+1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house or analog clock, and a solar array).  Note that this area can be disabled in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
 * A red arrow from the grid to the house indicates that the house is consuming (e.g. buying) power from the grid whereas a green arrow from the house to the grid indicates that the house is generating  (e.g. selling) power to the grid.
 * A white arrow between the house and the solar array shows whether the solar array is generating power or not.
 2. The middle area shows the current weather both outside of the house (obtained from a Weather Underground personal weather stations, NOAA city data, or OpenWeather city data) and inside the house (obtained from ecoBee thermostats).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disabled in the **Weather configuration** section.
