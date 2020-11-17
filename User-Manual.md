@@ -11,8 +11,8 @@ The display is divided into 3 sections:
 1. The top area shows energy usage from an eGauge monitoring system.  The display shows 3 icons (the electric grid, the house or analog clock, and a solar array).  Note that this area can be disabled in the **eGauge configuration** section if you don't want it.  There are also 2 arrows on the display to show how electricity is flowing:
 * A red arrow from the grid to the house indicates that the house is consuming (e.g. buying) power from the grid whereas a green arrow from the house to the grid indicates that the house is generating  (e.g. selling) power to the grid.
 * A white arrow between the house and the solar array shows whether the solar array is generating power or not.
-2. The middle area shows the current weather both outside of the house (obtained from a Weather Underground personal weather stations, NOAA city data, or OpenWeather city data) and inside the house (obtained from ecoBee thermostats).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disabled in the **Weather configuration** section.
-1. The bottom area monitors and controls intelligent electrical outlets.  Currently X10 (with some huge caveats detailed in the __Device support__ section) and Tp-Link outlets are supported.
+2. The middle area shows the current weather both outside of the house (obtained from a Weather Underground personal weather stations, NOAA city data, or OpenWeather city data).  Also, the outside weather shows barometric pressure (the icon shows up arrows for a rising barometer, down arrows for a falling barometer and no arrows for a steady barometer), wind direction and speed, and rain fall.  Note that this area can also be disabled in the **Weather configuration** section.
+1. The bottom area monitors and controls intelligent electrical outlets.  Currently X10 (with some huge caveats detailed in the __Device support__ section), Tp-Link, and Wemo outlets are supported.
 
 More details on the display are provided in the **Operation** section below.
 #### Phone vs Tablet
@@ -25,8 +25,7 @@ There are only three things to configure for an eGauge controler - layout, progr
 1. None - The eGauge area will not be shown
 1. Tablet - The eGauge area will use larger icons that are easier to see on a tablet.
 1. Phone - The eGauge area will use smaller icons that fit on a phone in portrait mode.
-* **Progress bar** This is a vertical bar that shows when the eGauge data will next be updated.  When the bar reaches the top the eGauge data is updated and the bar drops down to the bottom.
-* **Server** presents an edit field where the URL for the eGauge device is entered.  The server URL must begin with a protocol (e.g. _http://_).  The server name itself can be the local machine name (if you only want to access the device from your local Wifi network) or the cloud based name (typically using a suffix of _.d.egauge.net_).  For example, my eGauge device can be specified as either _http://n0ano-eg_ or _http://n0ano-eg.d.egauge.net_.  Note that this app does _not_ deal with eGauge security, if your device has enabled site-wide security you will not be able to talk to it.
+* **Server** presents an edit field where the URL for the eGauge device is entered.  The server URL must begin with a protocol (e.g. _http://_).  The server name itself can be the local machine name (if you only want to access the device from your local Wifi network) or the cloud based name (typically using a suffix of _.d.egauge.net_).  For example, my eGauge device can be specified as either _http://n0ano-eg_ or _http://n0ano-eg.d.egauge.net_.  If the eGauge device requires username/password authentication then appropriate edit text fields will provide that information.
 ### Weather ###
 The Weather configuration dialog presents 3 different controls - Layout, progress bar, and Weather Underground server.
 * **Layout** the same 3 choices that the eGauge section provides:
@@ -36,10 +35,7 @@ The Weather configuration dialog presents 3 different controls - Layout, progres
 * **Progress bar** Similar to the eGauge configuration there is a vertical bar that shows when the weather data will next be updated.  When the bar reaches the top the weather data is updated and the bar drops down to the bottom.
 * **Station ID** - this is an editable text field that contains the Weather Underground station ID that you wish to use.
 ### Thermostat ###
-There are 2 controls currently available for thermostats - Layout and ecoBee configuration (ecoBee is the only intelligent thermostat supported at this time).
-* **Layout** the two choices are:
-1. None - The thermostat area will not be shown
-1. Show - Thermostat data will be shown as a two column wide table with an icon, current temperature and device name for each of the ecoBee thermostats in the house.
+Unfortunately, last I checked the developer program for Nest was closed so I'm not able to provide support for Nest thermostats.  Hopefully more info will be available on this page in the future but, for now, the only option is the ecoBee configuration button.
 * **ECOBEE CONFIGURATION** - pressing this button will bring up a new dialog to configure the ecoBee thermostats.  The dialog will show the current **App Key**, **Access Token**, **Refresh Token** values, and buttons to authorize ecoBee access (ecoBee authorization is complex enough to require a separate section in this document titled **ecoBee Configuration**).
 ### Outlets ###
 Three areas that need to be configured for outlets:
